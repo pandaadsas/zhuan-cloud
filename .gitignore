@@ -30,3 +30,7 @@ Thumbs.db
 
 # ==== Zcode ====
 .Zcode
+
+# ===== 运行日志 =====
+backend/server.log
+*.log
